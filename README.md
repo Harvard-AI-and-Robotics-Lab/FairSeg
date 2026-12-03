@@ -8,7 +8,7 @@
 
 ## Download Harvard-FairSeg Dataset
 
-* The Harvard-FairSeg dataset can be accessed via this [link](https://huggingface.co/datasets/harvardairobotics/FairSeg). Here is the [table](https://huggingface.co/datasets/harvardairobotics/PatientOverlap) showing how patients from this dataset overlap with our other medical datasets. If you have any questions, please email <harvardophai@gmail.com> and <harvardairobotics@gmail.com>.
+* The Harvard-FairSeg dataset can be accessed via this [link](https://huggingface.co/datasets/harvardairobotics/FairSeg). Here is the [table](https://huggingface.co/datasets/harvardairobotics/PatientOverlap) showing how patients from this dataset overlap with our other major medical datasets. If you have any questions, please email <harvardophai@gmail.com> and <harvardairobotics@gmail.com>.
 
 * If you cannot directly download the Harvard-FairSeg dataset, please request access in the above Google Drive link, we will make sure to grant you access within 3-5 days.
 
